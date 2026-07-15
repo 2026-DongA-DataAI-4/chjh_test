@@ -1,0 +1,4 @@
+터미널 실행후 + 버튼 클릭후 gitbash 열기
+git init -> GIT1 폴더내에 투명처리 폴더 .git 생성 -> github 연결
+git remote add origin https://github.com/2026-DongA-DataAI-4/chjh_test
+git add.
